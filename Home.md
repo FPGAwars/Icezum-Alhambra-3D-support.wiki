@@ -54,9 +54,11 @@ Asegurarse de que los **tetones** estén **alineados con los taladros**
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() |   |
-| []() |  |
-| []() |   |
+| [icezum_alhambra-support.fcstd](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/icezum_alhambra-support.fcstd) | Fichero **Fuente** para FreeCAD  |
+| [Icezum-Alhambra-Support-with-text.stl](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/stl/Icezum-Alhambra-Support-with-text.stl) | Soporte con Texto. Formato **STL** |
+| [Icezum-Alhambra-Support-NO-text.stl](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/stl/Icezum-Alhambra-Support-NO-text.stl) | Soporte minimalista. Formato **STL** |
+| [Icezum-Alhambra-Support-with-text.step](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/step/Icezum-Alhambra-Support-with-text.step) | Soporte con Texto. Formato **STEP** |
+| [Icezum-Alhambra-Support-NO-text.step](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/step/Icezum-Alhambra-Support-NO-text.step) | Soporte minimalista. Formato **STEP ** |
 
 ## Vídeo
 
