@@ -70,6 +70,8 @@ La colocación de la placa en su soporte se puede ver fen este **vídeo de Youtu
 
 | [Album de fotos en Google](https://goo.gl/photos/2GnjTasSfCwV3nsJ7)   |           |
 |------------|----------|
+| [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-08.png|width=300px]]     | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-09.png|width=300px]] | 
+| [[|width=300px]]     | [[|width=300px]] | 
 | [[|width=300px]]     | [[|width=300px]] | 
 | [[|width=300px]]     | [[|width=300px]] | 
 
