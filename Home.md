@@ -83,7 +83,7 @@ La colocación de la placa en su soporte se puede ver en este **vídeo de Youtub
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine]()
+* [Pieza en Youmagine](https://www.youmagine.com/designs/support-for-the-icezum-alhambra-fpga-board)
 * [Freecad](http://www.freecadweb.org/)
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 
