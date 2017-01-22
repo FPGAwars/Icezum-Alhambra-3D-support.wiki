@@ -8,3 +8,34 @@
 
 ## Introducción
 
+## Descargas
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| []() |   |
+| []() |  |
+| []() |   |
+
+## Fotos
+
+| [Album de fotos en Google]()   |           |
+|------------|----------|
+| [[|width=300px]]     | [[|width=300px]] | 
+| [[|width=300px]]     | [[|width=300px]] | 
+
+## Autor
+[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+## Licencia
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/attribution-share-alike-creative-commons-license.png)
+
+Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+## Enlaces
+* [Pieza en Youmagine]()
+* [Freecad](http://www.freecadweb.org/)
+* [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+
+## Noticias
+* **22/Enero/2017**: Publicado el soporte en esta wiki
+
