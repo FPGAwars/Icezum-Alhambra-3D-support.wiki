@@ -12,6 +12,10 @@ Soporte para la tarjeta con FPGA [Icezum Alhambra](https://github.com/FPGAwars/i
 
 ![](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-02.jpg)
 
+Por la parte interna hay un **vaciado**, que permite ver la parte inferior de la placa:
+
+![](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-03.jpg)
+
 ## Descripción
 
 ## Montaje
