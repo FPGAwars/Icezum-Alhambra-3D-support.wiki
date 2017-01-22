@@ -62,7 +62,7 @@ Asegurarse de que los **tetones** estén **alineados con los taladros**
 
 ## Vídeo
 
-La colocación de la placa en su soporte se puede ver fen este **vídeo de Youtube**
+La colocación de la placa en su soporte se puede ver en este **vídeo de Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/DHeanhUQOzg/0.jpg)](https://www.youtube.com/watch?v=DHeanhUQOzg)
 
@@ -71,9 +71,8 @@ La colocación de la placa en su soporte se puede ver fen este **vídeo de Youtu
 | [Album de fotos en Google](https://goo.gl/photos/2GnjTasSfCwV3nsJ7)   |           |
 |------------|----------|
 | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-08.png|width=300px]]     | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-09.png|width=300px]] | 
-| [[|width=300px]]     | [[|width=300px]] | 
-| [[|width=300px]]     | [[|width=300px]] | 
-| [[|width=300px]]     | [[|width=300px]] | 
+| [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-10.png|width=300px]]     | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-11.png|width=300px]] | 
+| [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-12.png|width=300px]]     | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-13.png|width=300px]] | 
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
