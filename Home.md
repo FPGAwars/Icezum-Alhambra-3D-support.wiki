@@ -28,7 +28,7 @@ Los pasos para tener el soporte son los siguientes:
 
 ![](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-05.jpg)
 
-Elegir uno de los dos soportes, bajar el fichero .STL desde la sección de descarga e imprimir
+Elegir uno de los dos soportes, bajar el fichero .STL desde la [sección de descarga](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/wiki#descargas) e imprimir
 
 El soporte se ha impreso con los siguientes **parámetros**:
 
