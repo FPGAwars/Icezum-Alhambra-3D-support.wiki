@@ -68,7 +68,7 @@ La colocación de la placa en su soporte se puede ver fen este **vídeo de Youtu
 
 ## Fotos
 
-| [Album de fotos en Google]()   |           |
+| [Album de fotos en Google](https://goo.gl/photos/2GnjTasSfCwV3nsJ7)   |           |
 |------------|----------|
 | [[|width=300px]]     | [[|width=300px]] | 
 | [[|width=300px]]     | [[|width=300px]] | 
