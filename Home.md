@@ -62,7 +62,9 @@ Asegurarse de que los **tetones** estén **alineados con los taladros**
 
 ## Vídeo
 
-TODO
+La colocación de la placa en su soporte se puede ver fen este **vídeo de Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/DHeanhUQOzg/0.jpg)](https://www.youtube.com/watch?v=DHeanhUQOzg)
 
 ## Fotos
 
