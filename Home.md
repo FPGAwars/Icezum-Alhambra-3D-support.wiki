@@ -18,9 +18,7 @@ Por la parte interna hay un **vaciado**, que permite ver la parte inferior de la
 
 Este es el aspecto de los soportes cuando no tienen la placa encima. Se pueden ver las **dos pestañas** que hay en la parte superior e inferior, así como los **tetones** que se introducen por los taladros de la placa
 
-TODO
-
-## Descripción
+![](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-04.png)
 
 ## Montaje
 
