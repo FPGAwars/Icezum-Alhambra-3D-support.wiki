@@ -12,6 +12,10 @@ Soporte para la tarjeta con FPGA [Icezum Alhambra](https://github.com/FPGAwars/i
 
 ![](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-02.jpg)
 
+## Descripción
+
+## Montaje
+
 ## Descargas
 
 | Fichero       | Descripción |
