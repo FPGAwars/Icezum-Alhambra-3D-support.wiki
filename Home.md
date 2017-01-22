@@ -40,7 +40,15 @@ El soporte se ha impreso con los siguientes **parámetros**:
 
 ### Paso 2: Colocar la Icezum Alhambra sobre el soporte
 
+![](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-06.jpg)
+
+Asegurarse de que los **tetones** estén **alineados con los taladros**
+
 ### Paso 3: Presionar hasta escuchar un "clac"
+
+![](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-07.jpg)
+
+**Ejercer presión** sobre la placa hasta escuchar un "Clac". Asegurarse que los **tetones sobresalen** por los taladros. Una vez encajada, comprobar que dándole la vuelta y agitando no se cae la placa
 
 ## Descargas
 
