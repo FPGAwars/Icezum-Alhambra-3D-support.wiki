@@ -58,6 +58,10 @@ Asegurarse de que los **tetones** estén **alineados con los taladros**
 | []() |  |
 | []() |   |
 
+## Vídeo
+
+TODO
+
 ## Fotos
 
 | [Album de fotos en Google]()   |           |
