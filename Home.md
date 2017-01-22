@@ -22,6 +22,26 @@ Este es el aspecto de los soportes cuando no tienen la placa encima. Se pueden v
 
 ## Montaje
 
+Los pasos para tener el soporte son los siguientes:
+
+### Paso 1: Imprimir el soporte en 3D
+
+![](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-05.jpg)
+
+Elegir uno de los dos soportes, bajar el fichero .STL desde la sección de descarga e imprimir
+
+El soporte se ha impreso con los siguientes **parámetros**:
+
+* **Material**: PLA
+* **Impresora**: Prusa i3, Nozzle 0.4, base fría
+* **Laminador**: Probado con Cura 2.4 / Slic3r 1.2.9
+* **Altura de capa**: 0.2mm
+* **Velocidad**: 40mm/s
+
+### Paso 2: Colocar la Icezum Alhambra sobre el soporte
+
+### Paso 3: Presionar hasta escuchar un "clac"
+
 ## Descargas
 
 | Fichero       | Descripción |
