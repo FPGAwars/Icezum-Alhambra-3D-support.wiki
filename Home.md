@@ -8,7 +8,7 @@
 
 ## Introducción
 
-Soporte para la tarjeta con FPGA [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). La tarjeta se encaja por presión, y permanece acoplaca gracias a dos pestañas, por lo que no se necesitan tornillos. Hay disponibles **dos versiones**: una **minimalista**, que sólo contiene el soporte, y otra mayor, con **textos impresos** en 3D
+Soporte para la tarjeta con FPGA [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), diseñado con la herramienta libre [FreeCAD](http://www.freecadweb.org). La tarjeta se encaja por presión, y permanece acoplaca gracias a dos pestañas, por lo que no se necesitan tornillos. Hay disponibles **dos versiones**: una **minimalista**, que sólo contiene el soporte, y otra mayor, con **textos impresos** en 3D
 
 ![](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-02.jpg)
 
