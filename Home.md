@@ -70,9 +70,9 @@ La colocación de la placa en su soporte se puede ver en este **vídeo de Youtub
 
 | [Album de fotos en Google](https://goo.gl/photos/2GnjTasSfCwV3nsJ7)   |           |
 |------------|----------|
-| [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-08.png|width=300px]]     | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-09.png|width=300px]] | 
-| [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-10.png|width=300px]]     | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-11.png|width=300px]] | 
-| [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-12.png|width=300px]]     | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-13.png|width=300px]] | 
+| [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-08.png]]     | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-09.png]] | 
+| [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-10.png|width=300px]]     | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-11.png]] | 
+| [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-12.png|width=300px]]     | [[https://github.com/FPGAwars/Icezum-Alhambra-3D-support/raw/master/wiki/Icezum-alhambra-support-13.png]] | 
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
